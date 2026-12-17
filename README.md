@@ -6,7 +6,7 @@
 
 # FLÁVIO ALVES
 
-### Engenharia de Dados | Automação | Tecnologia
+### Analista de Dados | Engenharia de Dados | Automação | Tecnologia
 
 **Transformando dados em informação. Informação em inteligência.**
 
