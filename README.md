@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="RED CORE - Flávio Alves | Engenharia de Dados"/>
+
 
 <br/>
 
